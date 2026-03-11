@@ -1,0 +1,10 @@
+[project]
+name = "foundry-evals-challenge-5"
+version = "0.1.0"
+description = "Challenge 5: Agent Evaluation with Azure AI Foundry"
+requires-python = ">=3.10"
+dependencies = [
+    "azure-ai-projects>=2.0.0b3",
+    "azure-identity>=1.17.0",
+    "python-dotenv>=1.0.0",
+]
